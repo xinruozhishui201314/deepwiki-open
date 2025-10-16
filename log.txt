@@ -1,0 +1,17 @@
+[INFO] 已设置统一代理环境
+[INFO] 已设置统一代理环境
+INFO:     127.0.0.1:46532 - "GET /models/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46532 - "GET /models/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41840 - "GET /lang/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41868 - "GET /auth/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41852 - "GET /api/processed_projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41852 - "GET /auth/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41868 - "GET /api/processed_projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41852 - "GET /api/processed_projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41852 - "GET /api/processed_projects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55984 - "GET /models/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55984 - "GET /models/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45840 - "GET /api/wiki_cache?owner=local&repo=client&repo_type=local&language=zh&comprehensive=true HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45854 - "GET /local_repo/structure?path=%2Fhome%2Fdevin%2FDocuments%2Fgitlab%2Fclient HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45864 - "GET /auth/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45864 - "GET /auth/status HTTP/1.1" 200 OK
